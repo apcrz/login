@@ -1,0 +1,89 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    font-family: 'Roboto', sans-serif;
+    background: linear-gradient(135deg, #8196f0, #58327e);
+    color: #333;
+}
+
+.container {
+    background-color: #f3f3f3;
+    padding: 2.5rem 3rem;
+    border-radius: 25px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    text-align: center;
+    width: 350px;
+}
+
+h1 {
+    margin-bottom: 1.5rem;
+    font-size: 1.8rem;
+    color: #333;
+}
+
+.dados-login {
+    display: flex;
+    flex-direction: column;
+}
+
+.dados-login label {
+    margin-bottom: 0.5rem;
+    font-weight: bold;
+    color: #555;
+    text-align: left;
+}
+
+.dados-login input {
+    padding: 0.75rem;
+    margin-bottom: 1.5rem;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    font-size: 1rem;
+    transition: border-color 0.3s;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.dados-login input:focus {
+    border-color: #667eea;
+    outline: none;
+}
+
+.senha-container {
+    position: relative;
+}
+
+.senha-container input {
+    padding-right: 2.5rem;
+}
+
+.senha-container i {
+    position: absolute;
+    right: 10px;
+    top: 35%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    color: #555;
+}
+
+.dados-login button {
+    padding: 0.75rem;
+    border: none;
+    border-radius: 10px;
+    background-color: #667eea;
+    color: #fff;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.dados-login button:hover {
+    background-color: #764ba2;
+}
+
+.dados-login button:active {
+    background-color: #667eea;
+}
